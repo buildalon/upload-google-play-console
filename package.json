@@ -1,6 +1,6 @@
 {
   "name": "upload-google-play-console",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "A Github action to upload abb/apk and build metadata artifacts to the Google Play Console",
   "author": "Buildalon",
   "license": "MIT",
